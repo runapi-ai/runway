@@ -3,8 +3,6 @@
   "version": "0.2.9",
   "description": "RunAPI Runway skill for Claude Code, Codex, Gemini CLI, Cursor, and 50+ agents",
   "skills": [
-    {
-      "path": "skills/runway/SKILL.md"
-    }
+    "./skills/runway"
   ]
 }
